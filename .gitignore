@@ -1,0 +1,11 @@
+build/
+dist/
+*.exe
+*.dll
+*.so*
+*.dylib
+CMakeLists.txt.user*
+*.pro.user*
+.qtcreator/
+.DS_Store
+env.bat

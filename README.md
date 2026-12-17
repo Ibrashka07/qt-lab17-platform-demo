@@ -1,1 +1,0 @@
-# qt-lab17-platform-demo
